@@ -1,0 +1,22 @@
+cff-version: "1.2.0"
+title: "SRE-AI"
+version: "0.1.0"
+message: "If you use this software, please cite it using the following metadata."
+authors:
+  - given-names: "Akhil"
+    family-names: "Chamala"
+  - given-names: "Marcello"
+    family-names: "Martini"
+date-released: "2026-05-04"
+repository-code: "https://github.com/akhil-c12/sre-ai"
+preferred-citation:
+  type: software
+  title: "SRE-AI"
+  version: "0.1.0"
+  date-released: "2026-05-04"
+  repository-code: "https://github.com/akhil-c12/sre-ai"
+  authors:
+    - given-names: "Akhil"
+      family-names: "Chamala"
+    - given-names: "Marcello"
+      family-names: "Martini"

@@ -1,0 +1,9 @@
+{
+    "python.analysis.extraPaths": [
+        "./MCP-server",
+        "./sre-agent"
+    ],
+    "terminal.integrated.env.linux": {
+        "SRE_CONFIG": "cd \"$(git rev-parse --show-toplevel)/sre-agent\" && poetry run python -m experiments_runner.config_editor_cli"
+    }
+}
